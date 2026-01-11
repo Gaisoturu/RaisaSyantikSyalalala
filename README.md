@@ -1,1 +1,134 @@
-data:text/html;base64,PCFET0NUWVBFIGh0bWw+CjxodG1sIGxhbmc9ImlkIj4KPGhlYWQ+CjxtZXRhIGNoYXJzZXQ9IlVURi04Ij4KPG1ldGEgbmFtZT0idmlld3BvcnQiIGNvbnRlbnQ9IndpZHRoPWRldmljZS13aWR0aCwgaW5pdGlhbC1zY2FsZT0xLjAiPgo8dGl0bGU+UmV3YXJkIFNwZXNpYWw8L3RpdGxlPgo8c3R5bGU+CkBpbXBvcnQgdXJsKCdodHRwczovL2ZvbnRzLmdvb2dsZWFwaXMuY29tL2NzczI/ZmFtaWx5PVBvcHBpbnM6d2dodEA2MDA7ODAwJmRpc3BsYXk9c3dhcCcpOwpib2R5ewptYXJnaW46MDtoZWlnaHQ6MTAwdmg7ZGlzcGxheTpmbGV4O2p1c3RpZnktY29udGVudDpjZW50ZXI7YWxpZ24taXRlbXM6Y2VudGVyOwpiYWNrZ3JvdW5kOmxpbmVhci1ncmFkaWVudCgxMzVkZWcsI2ZmZDZlOCwjZmY5YWNiKTtmb250LWZhbWlseTpQb3BwaW5zLHNhbnMtc2VyaWY7b3ZlcmZsb3c6aGlkZGVuOwp9Ci5jYXJkewpiYWNrZ3JvdW5kOndoaXRlO3BhZGRpbmc6MzBweDtib3JkZXItcmFkaXVzOjI1cHg7dGV4dC1hbGlnbjpjZW50ZXI7Ym94LXNoYWRvdzowIDE1cHggMzBweCByZ2JhKDI1NSwxMDUsMTgwLDAuNCk7YW5pbWF0aW9uOnBvcCAxcyBlYXNlOwp9Ci5uYW1he2ZvbnQtc2l6ZToyNnB4O2NvbG9yOiNmZjJmOGU7bWFyZ2luLWJvdHRvbToxMHB4O2ZvbnQtd2VpZ2h0OjgwMDt9Cmgxe2NvbG9yOiNmZjRmOWE7Zm9udC1zaXplOjIycHg7YW5pbWF0aW9uOmdsb3cgMnMgaW5maW5pdGUgYWx0ZXJuYXRlO30KYnV0dG9ue21hcmdpbi10b3A6MjBweDtwYWRkaW5nOjE0cHggMjVweDtib3JkZXI6bm9uZTtib3JkZXItcmFkaXVzOjMwcHg7YmFja2dyb3VuZDpsaW5lYXItZ3JhZGllbnQoMTM1ZGVnLCNmZjRmOWEsI2ZmODVjMik7Y29sb3I6d2hpdGU7Zm9udC1zaXplOjE2cHg7Y3Vyc29yOnBvaW50ZXI7YW5pbWF0aW9uOnB1bHNlIDEuNXMgaW5maW5pdGU7fQouaGVhcnR7cG9zaXRpb246Zml4ZWQ7Ym90dG9tOi0yMHB4O2ZvbnQtc2l6ZToyMnB4O2NvbG9yOiNmZjRmOWE7YW5pbWF0aW9uOmZsb2F0IDZzIGxpbmVhciBpbmZpbml0ZTt9CkBrZXlmcmFtZXMgcG9we2Zyb217dHJhbnNmb3JtOnNjYWxlKC43KTtvcGFjaXR5OjB9dG97dHJhbnNmb3JtOnNjYWxlKDEpO29wYWNpdHk6MX19CkBrZXlmcmFtZXMgZ2xvd3tmcm9te3RleHQtc2hhZG93OjAgMCA1cHggI2ZmOWFjYn1bdG97dGV4dC1zaGFkb3c6MCAwIDE1cHggI2ZmNGY5YX19fQpAa2V5ZnJhbWVzIHB1bHNlezAlCntyYW5zZm9ybTpzY2FsZSgxKTt9NTAlCntyYW5zZm9ybTpzY2FsZSgxLjA4KTt9MTAwJXt0cmFuc2Zvcm06c2NhbGUoMSk7fX0KQGtleWZyYW1lcyBmbG9hdHtmcm9te3RyYW5zZm9ybTp0cmFuc2xhdGVZKDApIHNjYWxlKDEpO29wYWNpdHk6MX10b3t0cmFuc2Zvcm06dHJhbnNsYXRlWSgtMTAwdmgpIHNjYWxlKDEuNSk7b3BhY2l0eTowfX0KPC9zdHlsZT4KPC9oZWFkPgo8Ym9keT4KPGRpdiBjbGFzcz0iY2FyZCI+CjxkaXYgY2xhc3M9Im5hbWEiIGlkPSJuYW1hIj48L2Rpdj4KPGgxPlNFTEFNQVQgS0FNVSBURVJQSUxJSCBNRU5KQURJIFNBTEFIIEFBVFUgTUFIQVNJU1dBIFlBTkcgTUVOREFQQVRLQU4gUkVXQVJEIERBUkkgQlUgUklTQSBTWUFOVElLIFNZQUxBTEFMQUxBPC9oMT4KPGJ1dHRvbiBvbmNsaWNrPSJhbWJpbFJld2FyZCgpIj7wn46BIGFtYmlsIFJld2FyZDwvYnV0dG9uPgo8L2Rpdj4KPHNjcmlwdD4KbGV0IG5hbWE9cHJvbXB0KCJNYXN1a2thbiBOYW1hIE1haGFzaXN3YSIpIHx8ICJNQUhBU0lTV0EgU1BFU0lBTCI7CmRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJuYW1hIikuaW5uZXJUZXh0PSJTRUxBTUFUICIrIG5hbWEudG9VcHBlckNhc2UoKTsKc2V0SW50ZXJ2YWwoKCk9PnsKY29uc3QgaD1kb2N1bWVudC5jcmVhdGVFbGVtZW50KCJkaXYiKTsKaC5jbGFzc05hbWU9ImhlYXJ0IjsKaC5pbm5lckhUTUw9IuKdpCI7Cmguc3R5bGUubGVmdD1NYXRoLnJhbmRvbSgpKjEwMCsidnciOwpkb2N1bWVudC5ib2R5LmFwcGVuZENoaWxkKGgpOwpzZXRUaW1lb3V0KCgpPT5oLnJlbW92ZSgpLDYwMDApOwp9LDM1MCk7CmZ1bmN0aW9uIGFtYmlsUmV3YXJkKCl7YWxlcnQoIkh1YnVuZ2kgQnUgUmlzYSB1bnR1ayBtZW5nYW1iaWwgcmV3YXJkIOKdpCIpO30KPC9zY3JpcHQ+CjwvYm9keT4KPC9odG1sPg==
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reward Spesial</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@600;800&display=swap');
+
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #ffd6e8, #ff9acb);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden;
+}
+
+.card {
+    background: white;
+    padding: 28px;
+    border-radius: 25px;
+    text-align: center;
+    max-width: 360px;
+    box-shadow: 0 15px 30px rgba(255,105,180,0.4);
+    animation: pop 1s ease;
+}
+
+h1 {
+    color: #ff4f9a;
+    font-size: 22px;
+    animation: glow 2s infinite alternate;
+}
+
+.nama {
+    font-size: 26px;
+    color: #ff2f8e;
+    margin-bottom: 10px;
+}
+
+button {
+    margin-top: 20px;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #ff4f9a, #ff85c2);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 8px 15px rgba(255,79,154,0.4);
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pop {
+    from {transform: scale(0.7); opacity: 0;}
+    to {transform: scale(1); opacity: 1;}
+}
+
+@keyframes glow {
+    from {text-shadow: 0 0 5px #ff9acb;}
+    to {text-shadow: 0 0 15px #ff4f9a;}
+}
+
+@keyframes pulse {
+    0% {transform: scale(1);}
+    50% {transform: scale(1.08);}
+    100% {transform: scale(1);}
+}
+
+.heart {
+    position: fixed;
+    bottom: -20px;
+    font-size: 22px;
+    color: #ff4f9a;
+    animation: float 6s linear infinite;
+}
+
+@keyframes float {
+    from {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+    }
+    to {
+        transform: translateY(-100vh) scale(1.5);
+        opacity: 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <div class="nama" id="namaMahasiswa"></div>
+
+    <h1>
+        SELAMAT KAMU TERPILIH MENJADI SALAH SATU MAHASISWA
+        YANG MENDAPATKAN REWARD
+        DARI BU RISA SYANTIK SYALALALALA
+    </h1>
+
+    <button onclick="ambilReward()">🎁 Ambil Reward</button>
+</div>
+
+<script>
+// Ambil nama dari URL
+const params = new URLSearchParams(window.location.search);
+const nama = params.get("nama") || "MAHASISWA SPESIAL";
+document.getElementById("namaMahasiswa").innerText = "SELAMAT " + nama.toUpperCase();
+
+// Animasi love
+setInterval(() => {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "❤";
+    heart.style.left = Math.random() * 100 + "vw";
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 6000);
+}, 400);
+
+// Tombol WhatsApp
+function ambilReward() {
+    window.location.href =
+    "https://wa.me/628XXXXXXXXXX?text=Halo%20Bu%20Risa,%20saya%20" +
+    nama +
+    "%20ingin%20mengambil%20reward%20saya.%20Terima%20kasih%20💖";
+}
+</script>
+
+</body>
+</html>
